@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Font Awesome ve CSS dosyaları -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    
+    <title>Giyim Mağazası</title>
+</head>
+
+<body>
+    <!-- Header / Menü -->
+    <header id="header">
+        <a href="#"><img src="img/logo.png" class="logo" alt="logo"></a>
+
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Anasayfa</a></li>
+                <li><a href="shop.html">Alışveriş</a></li>
+                <li><a href="blog.html" class="active">Blog</a></li>
+                <li><a href="about.html">Hakkımızda</a></li>
+                <li><a href="contact.html">İletişim</a></li>
+                <li id="lg-bag"><a href="cart.html"><i class="fa fa-shopping-cart"></i></a></li>
+
+                <a href="#" id="close"><i class="fa fa-times"></i></a>
+            </ul>
+        </div>
+
+        <!-- Mobil Menü ve Sepet -->
+        <div id="mobile">
+            <i class="fa fa-shopping-cart"></i>
+            <i id="bar" class="fa fa-outdent"></i>
+        </div>
+    </header>
+
+    <!-- Sayfa Başlığı / Banner -->
+    <section id="page-header" class="blog-header">
+        <h2>#devamınıOku</h2>
+        <p>Ürünlerimiz hakkında hazırlanmış tüm örnek çalışmaları keşfedin!</p>
+    </section>
+
+    <!-- Blog / Haberler Bölümü -->
+    <section id="blog">
+        <!-- Blog Kartı 1 -->
+        <div class="blog-box">
+            <div class="blog-img">
+                <img src="img/readmore2.jpeg" alt="banner1">
+            </div>
+            <div class="blog-details">
+                <h4>Klasik Kemerli Trençkot</h4>
+                <p>
+                    Trençkot, klasik çizgileri modern detaylarla buluşturan zarif tasarımıyla her tarzın vazgeçilmez parçalarından biridir.
+                    Suya ve rüzgâra dayanıklı yapısı, mevsim geçişlerinde hem koruyucu hem de konforlu bir kullanım sunarken; bel kemeri ve ince
+                    dokulu kumaşı silueti daha şık bir görünüme kavuşturur. Hem günlük kombinlerde hem de özel günlerde kolayca uyum sağlayan trençkot,
+                    gardırobunuzda uzun yıllar kullanabileceğiniz zamansız bir şıklık vaat eder.
+                </p>
+                <a href="#">DEVAMINI OKU</a>
+            </div>
+            <h1>13/01</h1>
+        </div>
+
+        <!-- Blog Kartı 2 -->
+        <div class="blog-box">
+            <div class="blog-img">
+                <img src="img/readmore3.jpg" alt="banner2">
+            </div>
+            <div class="blog-details">
+                <h4>Pamuklu Jarse Fermuarlı Kapüşonlu</h4>
+                <p>
+                    Pamuklu jarse fermuarlı kapüşonlu, yumuşak dokusu sayesinde gün boyu rahatlık sunarken modern kesimiyle tarzınızı tamamlar. 
+                    Hafif yapısı ve nefes alan kumaşı sayesinde hem günlük kullanımda hem de spor aktivitelerinde ideal bir seçenektir.
+                </p>
+                <a href="#">DEVAMINI OKU</a>
+            </div>
+            <h1>03/12</h1>
+        </div>
+
+        <!-- Blog Kartı 3 -->
+        <div class="blog-box">
+            <div class="blog-img">
+                <img src="img/readmore4.jpg" alt="banner3">
+            </div>
+            <div class="blog-details">
+                <h4>Sırtı Açık Pullu Elbise</h4>
+                <p>
+                    Sırtı açık pullu elbise, zarafet ve ışıltıyı bir araya getiren etkileyici tasarımıyla özel davetlerin favori parçalarından biridir.
+                    Elbisenin tamamına işlenen parlak pullar, hareket ettikçe ışığı yansıtarak büyüleyici bir görünüm oluşturur. Derin sırt dekoltesi
+                    feminen bir şıklık sunarken, vücuda oturan kesimi silueti zarifçe ortaya çıkarır. 
+                </p>
+                <a href="#">DEVAMINI OKU</a>
+            </div>
+            <h1>08/11</h1>
+        </div>
+
+        <!-- Blog Kartı 4 -->
+        <div class="blog-box">
+            <div class="blog-img">
+                <img src="img/readmore5.jpg" alt="banner4">
+            </div>
+            <div class="blog-details">
+                <h4>Orta Bel Pileli Wide Leg Pantolon</h4>
+                <p>
+                    Orta bel pileli wide leg pantolon, rahat kesimi ve şık duruşuyla modern stilin en zarif parçalarından biridir. Bel kısmındaki pile
+                    detayları hem hareket özgürlüğü sağlar hem de pantolona sofistike bir görünüm kazandırır. Geniş paça yapısı sayesinde vücudu dengeli
+                    bir siluetle öne çıkaran bu model, hem günlük kombinlerde hem de ofis şıklığında kolayca kullanılabilir.
+                </p>
+                <a href="#">DEVAMINI OKU</a>
+            </div>
+            <h1>15/10</h1>
+        </div>
+    </section>
+
+    <!-- Sayfa Numaralandırma / Pagination -->
+    <section id="pagination" class="section-p1">
+        <a href="#">1</a>
+        <a href="#">2</a>
+        <a href="#"><i class="fas fa-long-arrow-alt-right"></i></a>
+    </section>
+
+    <!-- Newsletter / Abonelik Bölümü -->
+    <section id="newsletter" class="section-p1 section-m1">
+        <div class="newsText">
+            <h4>Haber Bültenimize Kaydolun.</h4>
+            <p>En son mağazamız ve özel tekliflerimiz hakkında <span>e-posta güncellemeleri alın.</span></p>
+        </div>
+        <div id="form">
+            <input type="text" placeholder="Email">
+            <button class="normal">Üye Ol</button>
+        </div>
+    </section>
+
+    <!-- Footer / Alt Bilgi -->
+    <footer class="section-p1">
+        <!-- İletişim Bilgileri -->
+        <div class="col">
+            <img class="logo" src="img/logo.png" alt="logo">
+            <h4>iletişim</h4>
+            <p><strong>Adres: </strong>Büyükdere Caddesi, 32. Sokak, No: 62, Beşiktaş/İstanbul</p>
+            <p><strong>Telefon: </strong>+90 555 555 55 55 /(+90)25963147 </p>
+            <p><strong>Saatler: </strong>10:00 - 18:00, Pzt - Cmt</p>
+
+            <!-- Sosyal Medya -->
+            <div class="follow">
+                <h4>Bizi Takip Et</h4>
+                <div class="icon">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-pinterest-p"></i>
+                    <i class="fab fa-youtube"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hakkında Bölümü -->
+        <div class="col">
+            <h4>Hakkında</h4>
+            <a href="#">Hakkımızda</a>
+            <a href="#">Teslimat Bilgileri</a>
+            <a href="#">Gizlilik Politikası</a>
+            <a href="#">Şartlar ve Koşullar</a>
+            <a href="#">Bize Ulaşın</a>
+        </div>
+
+        <!-- Hesabım Bölümü -->
+        <div class="col">
+            <h4>Hesabım</h4>
+            <a href="#">Giriş Yap</a>
+            <a href="#">Sepeti Görüntüle</a>
+            <a href="#">İstek Listem</a>
+            <a href="#">Siparişimi Takip Et</a>
+            <a href="#">Yardım</a>
+        </div>
+
+        <!-- App İndirme ve Ödeme Bilgisi -->
+        <div class="col install">
+            <h4>App'i İndir</h4>
+            <p>App Store ya da Google Play</p>
+            <div class="row">
+                <img src="img/app.jpg" alt="app">
+                <img src="img/play.jpg" alt="play">
+            </div>
+            <p>Güvenli Ödeme</p>
+            <img src="img/pay.png" alt="pay">
+        </div>
+
+        <!-- Telif Hakkı -->
+        <div class="copyright">
+            <p>Eslem Berra Özel tarafından 2025 Oluşturulmuştur.</p>
+        </div>
+    </footer>
+</body>
+</html>
